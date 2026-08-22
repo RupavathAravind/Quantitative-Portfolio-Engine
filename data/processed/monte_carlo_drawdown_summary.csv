@@ -1,0 +1,2 @@
+mean_maximum_drawdown,median_maximum_drawdown,drawdown_5th_percentile,drawdown_25th_percentile,drawdown_75th_percentile,drawdown_95th_percentile,probability_drawdown_gt_10pct,probability_drawdown_gt_20pct,probability_drawdown_gt_30pct,probability_drawdown_gt_40pct
+-0.119612562041202,-0.1105417039517192,-0.20544469563965506,-0.14258363528779236,-0.08696840168773999,-0.0639240001048422,0.6132,0.0581,0.0029,0.0001

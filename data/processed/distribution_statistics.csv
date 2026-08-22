@@ -1,0 +1,2 @@
+mean,standard_deviation,skewness,excess_kurtosis,jarque_bera_statistic,jarque_bera_pvalue,normality_result
+0.000862767777170587,0.010243707966408085,-0.2973828954110522,10.254665120018496,12805.94883912865,0.0,Reject normality assumption

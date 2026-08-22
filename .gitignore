@@ -1,0 +1,40 @@
+# Virtual environment
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+
+# Large/generated processed datasets
+data/processed/block_bootstrap_drawdowns.csv
+data/processed/block_bootstrap_returns.csv
+data/processed/bootstrap_monte_carlo_drawdowns.csv
+data/processed/bootstrap_monte_carlo_returns.csv
+data/processed/monte_carlo_drawdowns.csv
+data/processed/monte_carlo_final_values.csv
+data/processed/daily_returns.csv
+data/processed/log_returns.csv
+data/processed/price_matrix.csv
+
+# Generated static plots
+data/processed/*.png

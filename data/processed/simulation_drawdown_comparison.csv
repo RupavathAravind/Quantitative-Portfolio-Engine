@@ -1,0 +1,4 @@
+model,mean_max_drawdown,median_max_drawdown,probability_dd_10,probability_dd_20,probability_dd_30
+Gaussian Monte Carlo,-0.119612562041202,-0.1105417039517192,0.6132,0.0581,0.0029
+Historical Bootstrap,-0.1185952821037931,-0.1088291519188082,0.5897,0.064,0.003
+Block Bootstrap,-0.1181284154380556,-0.1070086858249181,0.5692,0.0842,0.0072
