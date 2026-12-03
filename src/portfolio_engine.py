@@ -1,7 +1,6 @@
-import pandas as pd
-import numpy as np
-import os
 
+import numpy as np
+import pandas as pd
 
 TRADING_DAYS = 252
 RISK_FREE_RATE = 0.0
@@ -130,7 +129,11 @@ if __name__ == "__main__":
 
     print("\nWeights:")
 
-    for asset, weight in zip(assets, weights):
+    for asset, weight in zip(
+        assets,
+        weights,
+        strict=False
+    ):
 
         print(
             f"{asset}: {weight:.4f}"

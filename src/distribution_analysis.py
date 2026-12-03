@@ -1,13 +1,7 @@
-import pandas as pd
-import numpy as np
 import os
 
-from scipy.stats import (
-    skew,
-    kurtosis,
-    jarque_bera
-)
-
+import pandas as pd
+from scipy.stats import jarque_bera, kurtosis, skew
 
 # ============================================================
 # LOAD PORTFOLIO RETURNS
@@ -173,7 +167,7 @@ if __name__ == "__main__":
     )
 
     print(
-        f"\nNormality Test Result:"
+        "\nNormality Test Result:"
     )
 
     print(

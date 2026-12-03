@@ -4,7 +4,6 @@ import numpy as np
 import pandas as pd
 from scipy.optimize import minimize
 
-
 TRADING_DAYS = 252
 
 PROCESSED_DIR = "data/processed"
@@ -462,7 +461,8 @@ if __name__ == "__main__":
 
         for asset, weight in zip(
             assets,
-            weights
+            weights,
+            strict=False
         ):
 
             weights_data.append(
@@ -512,7 +512,8 @@ if __name__ == "__main__":
 
         for asset, weight in zip(
             assets,
-            weights
+            weights,
+            strict=False
         ):
 
             print(

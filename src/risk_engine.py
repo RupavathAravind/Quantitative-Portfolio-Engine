@@ -1,8 +1,8 @@
-import pandas as pd
-import numpy as np
-from scipy.stats import norm
 import os
 
+import numpy as np
+import pandas as pd
+from scipy.stats import norm
 
 TRADING_DAYS = 252
 
@@ -509,7 +509,8 @@ if __name__ == "__main__":
 
     for asset, weight in zip(
         assets,
-        weights
+        weights,
+        strict=False
     ):
 
         print(
