@@ -1,9 +1,8 @@
-import yfinance as yf
-import pandas as pd
 import os
 
-from config.assets import ASSETS
+import yfinance as yf
 
+from config.assets import ASSETS
 
 START_DATE = "2015-01-01"
 END_DATE = "2026-08-21"

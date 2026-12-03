@@ -1,7 +1,7 @@
-import pandas as pd
-import numpy as np
 import os
 
+import numpy as np
+import pandas as pd
 
 TRADING_DAYS = 252
 
@@ -97,9 +97,7 @@ def calculate_recovery_days(
 
     trough_date = drawdown.idxmin()
 
-    trough_value = (
-        wealth_index.loc[trough_date]
-    )
+    
 
     # Look only AFTER the trough
     recovery_data = (
