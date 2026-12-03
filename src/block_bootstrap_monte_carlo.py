@@ -1,7 +1,7 @@
-import pandas as pd
-import numpy as np
 import os
 
+import numpy as np
+import pandas as pd
 
 # ============================================================
 # CONFIGURATION
@@ -142,7 +142,7 @@ def simulate_block_bootstrap(
     all_portfolio_returns = []
 
 
-    for simulation in range(
+    for _simulation in range(
         simulations
     ):
 

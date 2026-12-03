@@ -1,12 +1,21 @@
-import numpy as np
-import pandas as pd
+"""Run the whole engine: python main.py  (use --quick for a faster, smaller run)."""
 
-print("NumPy:", np.__version__)
-print("Pandas:", pd.__version__)
+import argparse
 
-data = pd.DataFrame({
-    "Asset": ["AAPL", "MSFT", "NVDA"],
-    "Weight": [0.33, 0.33, 0.34]
-})
+from config.settings import PROCESSED_DIR
+from src.pipeline import run
 
-print(data)
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--quick", action="store_true",
+                        help="1,000 simulations and 25 trials; report goes to data/processed/")
+    args = parser.parse_args()
+    if args.quick:  # keep the committed full-run report untouched
+        run(simulations=1000, trials=25, report_dir=PROCESSED_DIR / "quick_report")
+    else:
+        run()
+
+
+if __name__ == "__main__":
+    main()

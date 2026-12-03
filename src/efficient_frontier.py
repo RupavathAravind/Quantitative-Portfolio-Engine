@@ -1,8 +1,6 @@
-import pandas as pd
 import numpy as np
-
+import pandas as pd
 from scipy.optimize import minimize
-
 
 TRADING_DAYS = 252
 RISK_FREE_RATE = 0.0
